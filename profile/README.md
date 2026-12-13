@@ -38,3 +38,6 @@ Website: [indigoape.dev](https://indigoape.dev)
 Found a bug or have an idea? Open an issue on the project.
 
 The logo and colours are set in [indigoape/design](https://github.com/indigoape/design).
+The logo files here are copies of its frameless masters (`logo/final/masters/frameless/`);
+change them there first. For how the logo may be used, see its
+[logo guide](https://github.com/indigoape/design/blob/main/logo/README.md).
